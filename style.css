@@ -1,0 +1,265 @@
+:root {
+    --bg-main: #ffffff;          
+    --bg-sub: #f8fafc;           
+    --text-dark: #1e293b;        
+    --text-light: #475569;       
+    --medical-blue: #0284c7;     
+    --border-soft: #e2e8f0;      
+    --radius-premium: 10px;
+    --radius-button: 6px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', system-ui, sans-serif;
+}
+
+body {
+    background-color: var(--bg-main);
+    color: var(--text-dark);
+    line-height: 1.6;
+}
+
+/* --- UPDATED NAVIGATION (Logo Hidden & Links Shifted to Right) --- */
+header {
+    background-color: var(--bg-main);
+    display: flex;
+    flex-direction: column; 
+    width: 100%;
+    border-bottom: 1px solid var(--border-soft);
+}
+
+/* Uper ka logo aur extra white space hatane ke liye hide kiya */
+.logo {
+    display: none; 
+}
+
+.logo h2 {
+    color: var(--medical-blue);
+    font-weight: 700;
+    font-size: 1.3rem;
+}
+
+header nav {
+    background-color: #252a35; /* Solid Dark Blue Bar */
+    width: 100%;
+    padding: 12px 8%; 
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 10px;
+    justify-content: flex-end; /* Saare menu links ko right side par lane ke liye */
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #cbd5e1; 
+    font-weight: 600;
+    font-size: 0.95rem;
+    padding: 8px 12px;
+    border-radius: var(--radius-button);
+    transition: all 0.2s ease;
+}
+
+nav ul li a:hover, nav ul li a.active {
+    color: #ffffff; 
+    background-color: #1e293b; 
+}
+/* --------------------------------------------------------------------------------- */
+
+/* CLEAN RESTRUCTURED HERO TRACK WITH NO PROSE */
+.hero {
+    height: 50vh; 
+    display: flex;
+    justify-content: center; 
+    align-items: center;     
+    text-align: center;
+    padding: 0 10%;
+    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('https://images.unsplash.com/photo-1516549655169-df83a0774514?q=80&w=1600&auto=format&fit=crop') no-repeat center center/cover;
+}
+
+.hero-clean-text h1 { 
+    font-size: 3rem; 
+    color: #ffffff; 
+    font-weight: 800;
+    margin-bottom: 20px; 
+}
+
+/* SECTION STRUCTURES */
+.section-padding {
+    padding: 60px 8%;
+}
+
+.heading-center {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.heading-center h2 {
+    font-size: 2rem;
+    color: var(--text-dark);
+}
+
+/* 4 HOME CARDS WITH IMAGE SYSTEM UPDATE */
+.grid-4 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 20px;
+}
+
+.feature-card {
+    background-color: var(--bg-main);
+    border: 1px solid var(--border-soft);
+    border-radius: var(--radius-premium);
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.02);
+    transition: all 0.2s ease;
+}
+
+.feature-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.06);
+}
+
+.feature-card-img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+}
+
+.feature-card-content {
+    padding: 20px;
+    text-align: center;
+}
+
+.feature-card-content h3 {
+    color: var(--medical-blue);
+    margin-bottom: 8px;
+    font-size: 1.15rem;
+}
+
+.feature-card-content p {
+    color: var(--text-light);
+    font-size: 0.9rem;
+}
+
+/* ABOUT LAYOUT SYSTEMS */
+.about-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 40px;
+    max-width: 1100px;
+    margin: 0 auto;
+    align-items: center;
+}
+
+.about-image-block img {
+    width: 100%;
+    height: 380px;
+    object-fit: cover;
+    border-radius: var(--radius-premium);
+}
+
+.about-info-block {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.about-card {
+    background-color: var(--bg-main);
+    border: 1px solid var(--border-soft);
+    padding: 25px;
+    border-radius: var(--radius-premium);
+}
+
+.about-card h3 {
+    color: var(--medical-blue);
+    margin-bottom: 8px;
+}
+
+/* CARDS GENERICS */
+.grid-3 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+.grid-4-doctors {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background-color: var(--bg-main);
+    border: 1px solid var(--border-soft);
+    border-radius: var(--radius-premium);
+    overflow: hidden;
+}
+
+.card-img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.card-content {
+    padding: 20px;
+}
+
+/* UI INTERACTIVE ITEMS */
+.btn {
+    display: inline-block;
+    background-color: var(--medical-blue);
+    color: #ffffff;
+    padding: 12px 30px;
+    text-decoration: none;
+    font-weight: 600;
+    border-radius: var(--radius-button);
+    border: none;
+    cursor: pointer;
+}
+
+.form-container {
+    max-width: 580px;
+    margin: 0 auto;
+    background-color: var(--bg-sub);
+    padding: 35px;
+    border-radius: var(--radius-premium);
+    border: 1px solid var(--border-soft);
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.form-control {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid var(--border-soft);
+    border-radius: var(--radius-button);
+    background-color: var(--bg-main);
+    outline: none;
+}
+
+/* --- UPDATED FOOTER WITH SOLID DARK BLUE BACKGROUND --- */
+footer {
+    background-color: #252a35; /* Aapki navbar jesa solid dark blue color */
+    color: #ffffff;            /* Bold white text */
+    text-align: center;
+    padding: 25px;
+    margin-top: 40px;
+    font-weight: bold;         /* Text ko bold karne ke liye */
+    font-size: 0.95rem;
+}

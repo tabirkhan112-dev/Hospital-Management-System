@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Appointment | Hospital Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- HEADER / NAVIGATION -->
+    <header>
+        <div class="logo">
+            <h2>🏥 Hospital Management System</h2>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="doctors.html">Doctors</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- CLEAN BANNER HERO -->
+    <section class="hero">
+        <div class="hero-clean-text">
+            <h1>Hospital Management System</h1>
+            <a href="contact.html" class="btn">Book Appointment Now</a>
+        </div>
+    </section>
+
+    <!-- APPOINTMENT SECTION WITH LEFT FORM LAYOUT -->
+    <section class="section-padding" style="background-color: #f8fafc;">
+        <div class="heading-center">
+            <h2 style="font-size: 2.2rem; color: #1e293b; font-weight: 700;">Get In Touch</h2>
+            <p style="color: #64748b; margin-top: 8px; font-size: 1.05rem;">Book your slot or visit our center for immediate medical assistance.</p>
+        </div>
+
+        <!-- Main Split Container -->
+        <div style="max-width: 1100px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 40px; background: #ffffff; padding: 20px; border-radius: 16px; box-shadow: 0 10px 30px rgba(0,0,0,0.04); border: 1px solid #e2e8f0;">
+            
+            <!-- LEFT SIDE: The Stylish Form -->
+            <div style="flex: 1.3; min-width: 320px; padding: 20px;">
+                <h3 style="font-size: 1.4rem; color: #1e293b; margin-bottom: 20px; font-weight: 700;">Fill Appointment Form</h3>
+                
+                <form action="#">
+                    <div class="form-group" style="margin-bottom: 18px;">
+                        <label for="name" style="font-size: 0.9rem; color: #475569; font-weight: 600; margin-bottom: 6px;">Full Name</label>
+                        <input type="text" id="name" class="form-control" placeholder="e.g. John Doe" required 
+                               style="border: 1px solid #cbd5e1; padding: 12px 16px; border-radius: 8px; transition: border-color 0.2s; width: 100%; box-sizing: border-box;">
+                    </div>
+                    
+                    <div class="form-group" style="margin-bottom: 18px;">
+                        <label for="email" style="font-size: 0.9rem; color: #475569; font-weight: 600; margin-bottom: 6px;">Email Address</label>
+                        <input type="email" id="email" class="form-control" placeholder="name@example.com" required 
+                               style="border: 1px solid #cbd5e1; padding: 12px 16px; border-radius: 8px; width: 100%; box-sizing: border-box;">
+                    </div>
+                    
+                    <div class="form-group" style="margin-bottom: 18px;">
+                        <label for="service" style="font-size: 0.9rem; color: #475569; font-weight: 600; margin-bottom: 6px;">Select Medical Department</label>
+                        <select id="service" class="form-control" style="border: 1px solid #cbd5e1; padding: 12px 16px; border-radius: 8px; background-color: #ffffff; width: 100%; box-sizing: border-box;">
+                            <option>Cardiology (Heart Care)</option>
+                            <option>Pediatrics (Child Care)</option>
+                            <option>Dental Care</option>
+                            <option>Neurology (Brain & Spine)</option>
+                            <option>General Checkup</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group" style="margin-bottom: 22px;">
+                        <label for="message" style="font-size: 0.9rem; color: #475569; font-weight: 600; margin-bottom: 6px;">Symptoms / Special Notes</label>
+                        <textarea id="message" class="form-control" rows="4" placeholder="Describe your health problem briefly..." 
+                                  style="border: 1px solid #cbd5e1; padding: 12px 16px; border-radius: 8px; resize: none; width: 100%; box-sizing: border-box;"></textarea>
+                    </div>
+                    
+                    <div>
+                        <button type="submit" class="btn" style="width: 100%; padding: 14px; font-size: 1rem; border-radius: 8px; background-color: #0284c7; box-shadow: 0 4px 12px rgba(2, 132, 199, 0.25); font-weight: 700; cursor: pointer;">
+                            Confirm Appointment Now
+                        </button>
+                    </div>
+                </form>
+            </div>
+
+            <!-- RIGHT SIDE: Contact Information & Visual -->
+            <div style="flex: 1; min-width: 320px; padding: 20px; display: flex; flex-direction: column; justify-content: space-between; background-color: #f0fdf4; border-radius: 12px; border: 1px solid #dcfce7;">
+                <div>
+                    <h3 style="color: #15803d; font-size: 1.4rem; margin-bottom: 15px; font-weight: 700;">Hospital Information</h3>
+                    <p style="color: #166534; font-size: 0.95rem; margin-bottom: 25px;">Our help desk is always available to guide you through your medical requirements.</p>
+                    
+                    <div style="display: flex; flex-direction: column; gap: 20px;">
+                        <div style="display: flex; align-items: center; gap: 15px;">
+                            <span style="font-size: 1.5rem; background: #ffffff; padding: 8px 12px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.05);">📞</span>
+                            <div>
+                                <h4 style="margin: 0; font-size: 0.9rem; color: #166534;">Emergency Contact</h4>
+                                <p style="margin: 0; font-weight: 600; color: #1e293b;">+1 (555) 019-2834</p>
+                            </div>
+                        </div>
+
+                        <div style="display: flex; align-items: center; gap: 15px;">
+                            <span style="font-size: 1.5rem; background: #ffffff; padding: 8px 12px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.05);">⏰</span>
+                            <div>
+                                <h4 style="margin: 0; font-size: 0.9rem; color: #166534;">Working Hours</h4>
+                                <p style="margin: 0; font-weight: 600; color: #1e293b;">24/7 Support & OPD</p>
+                            </div>
+                        </div>
+
+                        <div style="display: flex; align-items: center; gap: 15px;">
+                            <span style="font-size: 1.5rem; background: #ffffff; padding: 8px 12px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.05);">📍</span>
+                            <div>
+                                <h4 style="margin: 0; font-size: 0.9rem; color: #166534;">Location</h4>
+                                <p style="margin: 0; font-weight: 600; color: #1e293b;">123 Health Ave, Medical District</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Premium clinic image for alignment balance -->
+                <div style="margin-top: 30px;">
+                    <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?q=80&w=500&auto=format&fit=crop" 
+                         alt="Clinic Desk" 
+                         style="width: 100%; height: 160px; object-fit: cover; border-radius: 8px; filter: grayscale(10%) contrast(110%);">
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; 2026 Hospital Management System. All Rights Reserved. Created by: TABEER KHAN</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
